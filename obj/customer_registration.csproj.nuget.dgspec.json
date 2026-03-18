@@ -1,0 +1,61 @@
+{
+  "format": 1,
+  "restore": {
+    "/home/lafaete_vieira/Área de trabalho/customer/customer_registration/customer_registration.csproj": {}
+  },
+  "projects": {
+    "/home/lafaete_vieira/Área de trabalho/customer/customer_registration/customer_registration.csproj": {
+      "version": "1.0.0",
+      "restore": {
+        "projectUniqueName": "/home/lafaete_vieira/Área de trabalho/customer/customer_registration/customer_registration.csproj",
+        "projectName": "customer_registration",
+        "projectPath": "/home/lafaete_vieira/Área de trabalho/customer/customer_registration/customer_registration.csproj",
+        "packagesPath": "/home/lafaete_vieira/.nuget/packages/",
+        "outputPath": "/home/lafaete_vieira/Área de trabalho/customer/customer_registration/obj/",
+        "projectStyle": "PackageReference",
+        "configFilePaths": [
+          "/home/lafaete_vieira/.nuget/NuGet/NuGet.Config"
+        ],
+        "originalTargetFrameworks": [
+          "net6.0"
+        ],
+        "sources": {
+          "https://api.nuget.org/v3/index.json": {}
+        },
+        "frameworks": {
+          "net6.0": {
+            "targetAlias": "net6.0",
+            "projectReferences": {}
+          }
+        },
+        "warningProperties": {
+          "warnAsError": [
+            "NU1605"
+          ]
+        }
+      },
+      "frameworks": {
+        "net6.0": {
+          "targetAlias": "net6.0",
+          "imports": [
+            "net461",
+            "net462",
+            "net47",
+            "net471",
+            "net472",
+            "net48",
+            "net481"
+          ],
+          "assetTargetFallback": true,
+          "warn": true,
+          "frameworkReferences": {
+            "Microsoft.NETCore.App": {
+              "privateAssets": "all"
+            }
+          },
+          "runtimeIdentifierGraphPath": "/usr/share/dotnet/sdk/6.0.428/RuntimeIdentifierGraph.json"
+        }
+      }
+    }
+  }
+}
